@@ -26,7 +26,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
 <g>${T.replace(/&nbsp;/g," ")}</g>
 
 `}let x=t.aspectRatio||w/R,y=R,P=y*x,z=typeof t.scaleToFit>"u"||t.scaleToFit,A=t.center?t.center.x:.5,B=t.center?t.center.y:.5,_=ko({width:R,height:w},No({width:y,height:P},x),t.rotation,z?{x:A,y:B}:{x:.5,y:.5}),F=t.zoom*_,S=t.rotation*(180/Math.PI),L={x:y*.5,y:P*.5},D={x:L.x-R*A,y:L.y-w*B},O=[`rotate(${S} ${L.x} ${L.y})`,`translate(${L.x} ${L.y})`,`scale(${F})`,`translate(${-L.x} ${-L.y})`,`translate(${D.x} ${D.y})`],U=t.flip&&t.flip.horizontal,C=t.flip&&t.flip.vertical,X=[`scale(${U?-1:1} ${C?-1:1})`,`translate(${U?-R:0} ${C?-w:0})`],K=`<?xml version="1.0" encoding="UTF-8"?>
-<svg width="${y}${v}" height="${P}${b}"
+<svg width="${y}${v}" height="${P}${b}" 
 viewBox="0 0 ${y} ${P}" ${l?'style="background:'+l+'" ':""}
 preserveAspectRatio="xMinYMin"
 xmlns:xlink="http://www.w3.org/1999/xlink"
